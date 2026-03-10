@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<title>Ερωτηματολόγιο Διαδικτύου</title>
+<style>
+body{
+    background-color:#76dfffaf;
+    font-family: Arial;
+}
+.container{
+    width:600px;
+    margin:auto;
+    background:#ffffff;
+    padding:20px;
+    border:1px solid rgb(0, 0, 0);
+}
+h2{
+    text-align:center;
+}
+.section{
+    margin-top:20px;
+    padding-top:10px;
+    border-top:1px solid rgb(0, 0, 0);
+}
+textarea{
+    width:100%;
+    height:80px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Ερωτηματολόγιο Διαδικτύου</h2>
+
+<form>
+
+<label>βάλε το ονοματάκι σου</label>
+<input type="text" name="name"><br><br>
+
+<label>βάλε το επώνυμο σου</label>
+<input type="text" name="lastname">
+
+<div class="section">
+<p><b>Πόσες ώρες παίζεις την ημέρα υπολογιστή;</b></p>
+
+<input type="radio" name="hours"> Μέχρι 1 ώρα<br>
+<input type="radio" name="hours"> 2 με 3 ώρες<br>
+<input type="radio" name="hours"> Μέχρι 6 ώρες<br>
+<input type="radio" name="hours"> Πάνω από 6 ώρες
+</div>
+
+<div class="section">
+<label>Θεωρείς τον εαυτό σου εξαρτημένο</label>
+<input type="checkbox">
+</div>
+
+<div class="section">
+<p>Εγώ στο διαδίκτυο :</p>
+
+<select multiple size="3">
+<option>γνωρίζω καινούριους ανθρώπους</option>
+<option>νιώθω ελεύθερος</option>
+<option>ξεπερνάω τη μοναξιά μου</option>
+</select>
+</div>
+
+<div class="section">
+<p>Γράψε για ποιο λόγο σου αρέσει να είσαι στον υπολογιστή</p>
+
+<textarea></textarea>
+</div>
+
+<br>
+
+<input type="submit" value="Τέλος">
+<input type="reset" value="Αναίρεση">
+
+</form>
+
+</div>
+
+</body>
+</html>
